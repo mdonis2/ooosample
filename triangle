@@ -1,0 +1,45 @@
+package MyClass;
+
+public class Triangle {
+    public double Height;
+    public double Base;
+    private double Area;
+    public Triangle(double Height, double Base)
+    {
+     this.Height=Height;
+     this.Base=Base;
+     this.Area=0;
+    }
+    
+    public void CalcArea()
+    {
+        this.Area =((this.Height*this.Base)/2);
+         
+    }
+    
+        public double getArea()
+    
+    {
+        return this.Area;
+    }
+        public double getHeight()
+    {
+      return this.Height;
+    }         
+     public double getBase()
+   {   
+    return this.Base;
+    
+   }
+     public void setHeight (double h)
+     {
+     
+    
+    public void setBase(double b)
+   
+     }
+   
+     
+}
+
+
